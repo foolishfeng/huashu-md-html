@@ -1,0 +1,2 @@
+[command]
+script='scripts/any_to_md.py'

@@ -1,0 +1,2 @@
+[command]
+script='scripts/md_to_html.py'
